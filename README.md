@@ -1,5 +1,7 @@
 # German Exam Trainer A1 and A2
 
+**What should I practise today to pass my German exam?**
+
 A learning app for the German A1 and A2 exams. It gives you a plan for each day and practises listening, reading, writing and speaking. It runs in the browser on your own computer, with plain JavaScript and a small Python server. Nothing has to be installed besides Python.
 
 ![Practice page with the four exam skills](docs/practice.png)
